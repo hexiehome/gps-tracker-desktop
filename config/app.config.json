@@ -1,0 +1,22 @@
+{
+  "map": {
+    "provider": "amap",
+    "apiKey": "",
+    "defaultCenter": [116.404, 39.915],
+    "defaultZoom": 11
+  },
+  "database": {
+    "name": "gps_tracker.db",
+    "backupEnabled": true,
+    "backupInterval": 86400000
+  },
+  "export": {
+    "defaultPDFTemplate": "default",
+    "maxExportRows": 10000
+  },
+  "security": {
+    "sessionTimeout": 86400000,
+    "maxLoginAttempts": 5,
+    "lockoutDuration": 300000
+  }
+}

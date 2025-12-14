@@ -1,0 +1,180 @@
+{
+  "common": {
+    "confirm": "確認",
+    "cancel": "キャンセル",
+    "save": "保存",
+    "delete": "削除",
+    "edit": "編集",
+    "add": "追加",
+    "search": "検索",
+    "reset": "リセット",
+    "export": "エクスポート",
+    "import": "インポート",
+    "generate": "生成",
+    "submit": "送信",
+    "back": "戻る",
+    "next": "次へ",
+    "previous": "前へ",
+    "close": "閉じる",
+    "loading": "読み込み中...",
+    "success": "成功",
+    "error": "エラー",
+    "warning": "警告",
+    "info": "情報",
+    "yes": "はい",
+    "no": "いいえ"
+  },
+  "menu": {
+    "dashboard": "ダッシュボード",
+    "dataManagement": "データ管理",
+    "dataGenerate": "データ生成",
+    "dataImport": "データインポート",
+    "dataQuery": "データクエリ",
+    "mapView": "マップビュー",
+    "statistics": "統計",
+    "reportExport": "レポートエクスポート",
+    "userManagement": "ユーザー管理",
+    "settings": "設定"
+  },
+  "login": {
+    "title": "クロスプラットフォームGPSデータ管理・分析ツール",
+    "username": "ユーザー名",
+    "password": "パスワード",
+    "rememberMe": "ログイン状態を保持",
+    "loginButton": "ログイン",
+    "loginSuccess": "ログイン成功",
+    "loginFailed": "ログイン失敗",
+    "usernamePlaceholder": "ユーザー名を入力",
+    "passwordPlaceholder": "パスワードを入力"
+  },
+  "dashboard": {
+    "welcome": "クロスプラットフォームGPSデータ管理・分析ツールへようこそ",
+    "totalData": "総データ量",
+    "totalVehicles": "総車両数",
+    "todayData": "本日のデータ",
+    "quickActions": "クイックアクション"
+  },
+  "dataGenerate": {
+    "title": "GPSデータ生成",
+    "count": "生成数",
+    "vehiclePrefix": "車両プレフィックス",
+    "longitudeRange": "経度範囲",
+    "latitudeRange": "緯度範囲",
+    "timeRange": "時間範囲",
+    "intervalSeconds": "間隔（秒）",
+    "generateButton": "データ生成",
+    "downloadButton": "Excelダウンロード",
+    "generating": "生成中...",
+    "generateSuccess": "生成成功",
+    "generateFailed": "生成失敗"
+  },
+  "dataImport": {
+    "title": "データインポート",
+    "selectFile": "ファイル選択",
+    "dragFile": "またはファイルをここにドラッグ",
+    "fileFormat": "対応形式: .xlsx, .xls",
+    "preview": "データプレビュー",
+    "importButton": "データインポート",
+    "importing": "インポート中...",
+    "importSuccess": "インポート成功",
+    "importFailed": "インポート失敗",
+    "successCount": "成功",
+    "errorCount": "失敗",
+    "totalCount": "合計"
+  },
+  "dataQuery": {
+    "title": "データクエリ",
+    "vehicleNumber": "車両番号",
+    "startTime": "開始時刻",
+    "endTime": "終了時刻",
+    "queryButton": "クエリ",
+    "exportButton": "エクスポート",
+    "columns": {
+      "vehicleNumber": "車両番号",
+      "longitude": "経度",
+      "latitude": "緯度",
+      "timestamp": "タイムスタンプ",
+      "speed": "速度 (km/h)",
+      "direction": "方向",
+      "address": "住所",
+      "actions": "アクション"
+    }
+  },
+  "mapView": {
+    "title": "軌跡マップ",
+    "selectVehicle": "車両選択",
+    "selectTimeRange": "時間範囲選択",
+    "showTrajectory": "軌跡表示",
+    "playback": "軌跡再生",
+    "play": "再生",
+    "pause": "一時停止",
+    "stop": "停止",
+    "speed": "再生速度"
+  },
+  "statistics": {
+    "title": "統計",
+    "vehicleStatistics": "車両統計",
+    "totalMileage": "総走行距離",
+    "totalDuration": "総時間",
+    "averageSpeed": "平均速度",
+    "maxSpeed": "最高速度",
+    "stayPoints": "滞在ポイント",
+    "timeDistribution": "時間分布",
+    "morning": "午前 (6-12)",
+    "afternoon": "午後 (12-18)",
+    "evening": "夕方 (18-24)",
+    "night": "夜間 (0-6)"
+  },
+  "reportExport": {
+    "title": "レポートエクスポート",
+    "selectTemplate": "テンプレート選択",
+    "selectVehicle": "車両選択",
+    "selectTimeRange": "時間範囲選択",
+    "includeStatistics": "統計情報を含む",
+    "includeDataTable": "データテーブルを含む",
+    "includeMap": "マップを含む",
+    "includeCharts": "チャートを含む",
+    "exportButton": "PDFエクスポート",
+    "exporting": "エクスポート中...",
+    "exportSuccess": "エクスポート成功",
+    "exportFailed": "エクスポート失敗"
+  },
+  "userManagement": {
+    "title": "ユーザー管理",
+    "addUser": "ユーザー追加",
+    "editUser": "ユーザー編集",
+    "deleteUser": "ユーザー削除",
+    "username": "ユーザー名",
+    "realName": "実名",
+    "role": "役割",
+    "status": "ステータス",
+    "createdAt": "作成日時",
+    "actions": "アクション",
+    "roles": {
+      "admin": "管理者",
+      "user": "ユーザー"
+    },
+    "statuses": {
+      "active": "有効",
+      "inactive": "無効"
+    },
+    "deleteConfirm": "このユーザーを削除してもよろしいですか？"
+  },
+  "settings": {
+    "title": "設定",
+    "language": "言語",
+    "theme": "テーマ",
+    "mapApiKey": "マップAPIキー",
+    "saveSuccess": "保存成功",
+    "saveFailed": "保存失敗"
+  },
+  "errors": {
+    "networkError": "ネットワークエラー",
+    "serverError": "サーバーエラー",
+    "unauthorized": "未認証",
+    "forbidden": "アクセス禁止",
+    "notFound": "見つかりません",
+    "validationError": "検証エラー",
+    "unknownError": "不明なエラー"
+  }
+}
